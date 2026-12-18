@@ -1,0 +1,1 @@
+{"probes": [{"path": "/", "status": 200, "x_content_type_options": "nosniff"}, {"path": "/api/v1/products", "status": 200, "x_content_type_options": "nosniff"}]}

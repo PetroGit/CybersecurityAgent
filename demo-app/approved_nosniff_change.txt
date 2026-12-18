@@ -1,0 +1,10 @@
+MANUAL, REVIEWED CHANGE TO EXISTING demo-app/app.py
+
+In class Handler(BaseHTTPRequestHandler), add:
+
+    def end_headers(self):
+        self.send_header('X-Content-Type-Options', 'nosniff')
+        super().end_headers()
+
+This adds the header to HTML, JSON, and error responses without changing the existing route logic.
+Review and manually edit demo-app/app.py; the verification workflow never applies this change.

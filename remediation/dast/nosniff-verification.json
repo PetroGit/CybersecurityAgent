@@ -1,0 +1,26 @@
+{
+  "rule_id": "10021",
+  "environment": "local-docker-test",
+  "status": "resolved_in_test_environment",
+  "baseline_alerts": 1,
+  "after_alerts": 0,
+  "baseline_affected_paths": [
+    "/",
+    "/api/v1/products"
+  ],
+  "endpoint_checks": [
+    {
+      "path": "/",
+      "retested": true,
+      "nosniff": true,
+      "status": 200
+    },
+    {
+      "path": "/api/v1/products",
+      "retested": true,
+      "nosniff": true,
+      "status": 200
+    }
+  ],
+  "note": "ZAP baseline is passive. This is local evidence, not independent control certification."
+}
